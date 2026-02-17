@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useCallback } from 'react';
-import { getStats } from '../api';
+import { getStats } from '../../api';
 import './Stats.css';
 
 function Stats({ refreshTrigger }) {

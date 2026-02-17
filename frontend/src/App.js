@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
 import './App.css';
-import TicketForm from './components/TicketForm';
-import TicketList from './components/TicketList';
-import Stats from './components/Stats';
+import TicketForm from './components/TicketForm/TicketForm';
+import TicketList from './components/TicketList/TicketList';
+import Stats from './components/Stats/Stats';
 
 function App() {
   const [refreshTrigger, setRefreshTrigger] = useState(0);

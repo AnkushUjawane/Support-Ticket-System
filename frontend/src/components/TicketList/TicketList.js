@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useCallback } from 'react';
-import { getTickets, updateTicket } from '../api';
+import { getTickets, updateTicket } from '../../api';
 import './TicketList.css';
 
 function TicketList({ refreshTrigger }) {

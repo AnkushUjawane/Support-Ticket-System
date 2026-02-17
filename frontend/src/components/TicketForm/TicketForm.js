@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { createTicket, classifyTicket } from '../api';
+import { createTicket, classifyTicket } from '../../api';
 import './TicketForm.css';
 
 function TicketForm({ onTicketCreated }) {
